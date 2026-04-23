@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/260112/demo_hello_word/hello-react" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260119/demo-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260119/to-do-list" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260119/to-do-list-v2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260119/to-do-list-v3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260202/demo1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260302/demo1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260302/demo2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260309/demo1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/260309/ecommer-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/shopping-pc-gk" vcs="Git" />
+  </component>
+</project>
